@@ -1,0 +1,7 @@
+Just Use it
+python auto_clipper.py --url "https://www.youtube.com/watch?v=ss9idvprNTs" --prompt "funny or best moment"
+
+Dont use it
+ffmpeg -i output_clip.mp4 -c:v libx264 -preset fast -crf 23 -c:a copy fixed_output_clip.mp4
+whisperx output_clip.mp4 --model medium --output_format srt --output_dir ./subtitles --compute_type float32 --no_align
+ffmpeg -i output_clip.mp4 -vf subtitles=./subtitles/output_clip.srt final_output.mp4

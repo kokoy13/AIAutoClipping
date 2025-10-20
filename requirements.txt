@@ -1,0 +1,6 @@
+sudo apt install ffmprg
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121  # gunakan sesuai GPU mu
+pip install yt-dlp moviepy scenedetect opencv-python pillow tqdm librosa pysrt transformers ffmpeg-python
+pip install git+https://github.com/openai/whisper.git
+pip install whisperx
+pip install pysrt
